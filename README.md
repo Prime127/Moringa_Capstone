@@ -9,7 +9,7 @@ A minimal REST API built with Golang for the Moringa AI Capstone.
 2. **Access the data:**
 Open your browser and go to: http://localhost:8080/books
 
-🧠 Learning Highlights
+Learning Highlights
 Built a web server using only Go's standard library.
 
 Implemented JSON encoding with Struct tagging.
